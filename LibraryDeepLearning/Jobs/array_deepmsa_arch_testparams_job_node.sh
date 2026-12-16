@@ -79,8 +79,8 @@ EXPERIMENTE_NAME="BALIBASE"
 TECI="100"
 TECV="0.005"
 LEARNING_RATE="0.0001"
-EXECS_NUMBER="2"
-RANDOM="--random_seed"
+EXECS_NUMBER="5"
+RANDOM_SEED="--random_seed"
 
 
 ## Change working directory
@@ -111,21 +111,21 @@ else
 			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_Arch" -a generic -ai 6 -ao 1 -el \ 
 			--embedding_dims 10 $ARCHITETURE --dropout 0.005 -b $BATCHS_SIZE  \
 			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv ${TECV} --teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
-			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}.AligStats.csv" \
+			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}.AligStats.csv" \
 			--n_stats_name ParameterTesting_ArchSize_${JOB_NAME} --n_add_neural_stats \
 			--training_executions_number ${EXECS_NUMBER} --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
 			--do_testing -tn ParameterTesting_ArchSize --t_show_stats --t_add_stats \
-			${RANDOM} "
+			${RANDOM_SEED} "
 
 	python ./DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}" $DATASET \
 			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_Arch" -a generic -ai 6 -ao 1 -el \
 			--embedding_dims 10 $ARCHITETURE --dropout 0.005 -b $BATCHS_SIZE  \
 			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv ${TECV} -teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
-			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}.AligStats.csv" \
+			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}.AligStats.csv" \
 			--n_stats_name ParameterTesting_ArchSize_${JOB_NAME} --n_add_neural_stats \
 			--training_executions_number ${EXECS_NUMBER}  --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
 			--do_testing -tn ParameterTesting_ArchSize --t_show_stats --t_add_stats \
-			${RANDOM}
+			${RANDOM_SEED}
 
 fi
 

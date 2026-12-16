@@ -571,7 +571,7 @@ def test():
 #--------------------------->
     # --> Testing Architecture Size - Test_Params
     testargs = ["DNN-TCoffee_v1.py", '--experiment_name', 'ParameterTesting_TrainingSet_ArchitectureSize', \
-                "--input_dir", "../Test/Params_Test/", "--output_dir", "./NewLibs/Params_Test/", \
+                "--input_dir", "../Test/Params_Test2/", "--output_dir", "./NewLibs/Params_Test/", \
                 "-a", "generic", "-ai", "6", "-ao", "1", \
                 "-el", "--embedding_dims", "10", \
                 "-gls", "1000", "1500", "500", "100", "1", \
@@ -584,7 +584,7 @@ def test():
                 "--n_alignment", \
                 "--n_stats", "--n_stats_file", "ParametersTesting_TrainingSet_ArchitectureSize.AligStats.csv", \
                 "--n_stats_name", "ParameterTesting_TrainingSet_ArchitectureSize", "--n_add_neural_stats", \
-                "--training_executions_number", "2", \
+                "--training_executions_number", "1", \
                 "--n_add_stats", "--library_normalized", "--dataset_normalized", "-dnt", "MaxMin", \
                 "--do_testing", "-tn", "ParameterTesting_TrainingSet_ArchitectureSize", "--t_show_stats",
                 "--t_add_stats", \

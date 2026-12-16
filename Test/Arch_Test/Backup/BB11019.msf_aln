@@ -1,0 +1,152 @@
+PileUp
+
+
+
+   MSF:  519  Type: P    Check:   757   .. 
+
+ Name: 1ped_A oo  Len:  519  Check:  6035  Weight:  1.000
+ Name: 2ohx_A oo  Len:  519  Check:  7761  Weight:  1.000
+ Name: 1e3j_A oo  Len:  519  Check:  5742  Weight:  1.000
+ Name: 1vj0_A oo  Len:  519  Check:  9732  Weight:  1.000
+ Name: 1kol_A oo  Len:  519  Check:  8924  Weight:  1.000
+ Name: 1gu7_A oo  Len:  519  Check:  8301  Weight:  1.000
+ Name: 1qor_A oo  Len:  519  Check:  5401  Weight:  1.000
+ Name: 1iyz_A oo  Len:  519  Check:   636  Weight:  1.000
+ Name: 1o89_A oo  Len:  519  Check:  2196  Weight:  1.000
+ Name: 1vj1_A oo  Len:  519  Check:  6029  Weight:  1.000
+
+//
+
+
+
+1ped_A      MK..GFA... ....MLG... .I.N.....K ...LGWIE.. ...KERP..V 
+2ohx_A      ST..AGKVIK CKAAVLW... .EEKK....P ...FSIEE.. ...VEVA..P 
+1e3j_A      DN..LSA... ...VLYK... .Q.N.....D ...LRLEQ.. ...RPIP..E 
+1vj0_A      MGLKAHA... ...MVLE... .KFNQ....P ...LVYKE.. ...FEIS..D 
+1kol_A      GN..RGV... ....VYL... .GSG.....K ...VEVQKID YPKMQDPRGK 
+1gu7_A      MI..TA.... .QAVLYT... .QHGE....P KDVLFTQSFE ...IDDD..N 
+1qor_A      A......... .TRIEFH... .KHGG....P ...EVLQAVE ...FTPA..D 
+1iyz_A      MK..AWV... ....LKR... .L.GG....P ...LELVD.. ...LPEP..E 
+1o89_A      L......... .QALLLE... .QQT.....L ...ASVQT.. ...LDES..R 
+1vj1_A      HX..IIQR.. ...VVLNSRP GKNGNPVAEN ...FRVEE.. ...FSLL..D 
+
+
+1ped_A      .AGSYDAIVR PLAVSPCTSD I...HTVFEG AL...G.... .....D..RK 
+2ohx_A      .PKAHEVRIK MVATGICRSD D...HVV.SG TLV....... .....T..PL 
+1e3j_A      .PKEDEVLLQ MAYVGICGSD V...HYYEHG RIADFI.... .....V..KD 
+1vj0_A      .IPRGSILVE ILSAGVCGSD V...HMF.RG ED..PR.... .....V..PL 
+1kol_A      .KIEHGVILK VVSTNICGSD Q...HMV.RG RT...T.... .....A..QV 
+1gu7_A      .LAPNEVIVK TLGSPVNPSD I...NQI.QG VYP.SKPAKT TGFGTT..EP 
+1qor_A      .PAENEIQVE NKAIGINFID T...YIR.SG LYP..P.... .....P..SL 
+1iyz_A      .AEEGEVVLR VEAVGLNFAD H...LMR.LG AY...L.... .....TRLHP 
+1o89_A      .LPEGDVTVD VHWSSLNYKD A...LAI.TG KGK.II.... .....R..NF 
+1vj1_A      ALNEGQVQVR TLYLSVDPYX RCKXNED.TG TD..YL.... .....A..PW 
+
+
+1ped_A      NMILGHE..A VGEVVEVGSE V.....KDFK PGDRVIVPCT TPDWRSLE.. 
+2ohx_A      PVIAGHE..A AGIVESIGEG V.....TTVR PGDKVIPLFT PQCGKCRVCK 
+1e3j_A      PMVIGHE..A SGTVVKVGKN V.....KHLK KGDRVAVEPG VPCRRCQFCK 
+1vj0_A      PIILGHE..G AGRVVEVNGE KRDLNGELLK PGDLIVWNRG ITCGECYWCK 
+1kol_A      GLVLGHE..I TGEVIEKGRD V.....ENLQ IGDLVSVPFN VACGRCRSCK 
+1gu7_A      AAPCGNE..G LFEVIKVGSN V.....SSLE AGDWVIPSH. VNFGT..... 
+1qor_A      PSGLGTE..A AGIVSKVGSG V.....KHIK AGDRVVYAQ. SALGAY.... 
+1iyz_A      PFIPGME..V VGVVEG..RR Y.....AALV P......... .......... 
+1o89_A      PMIPGID..F AGTVRTSE.. D.....PRFH AGQEVLLTG. WGVGENHWGG 
+1vj1_A      QLAQVADGGG IGIVEE..SK H.....QKLA KGDFVTSFYW PWQTK..... 
+
+
+1ped_A      .VQAG.FQQH SNGML..... .........A GWKF..SN.. FK.DGVFGEY 
+2ohx_A      HPEGN.FCLK NDLSMPRGTM QDGTSRFTCR GKPI..HH.. FLGTSTFSQY 
+1e3j_A      EGKYN.LCPD LT..F..... .......... ..CA....TP PD.DGNLARY 
+1vj0_A      VSKEPYLCPN RK..V..... .........Y GINRGCSEYP HL.RGCYSSH 
+1kol_A      EMHTG.VCLT VNPAR..... .........A GGAYGYVDMG DW.TGGQAEY 
+1gu7_A      .......... .......... ...WRTH... .......... .......... 
+1qor_A      .......... .......... ....SSV... .......... .......... 
+1iyz_A      .......... .......... .......... .......... ...QGGLAER 
+1o89_A      .......... .......... ...LAEQ... .......... .......... 
+1vj1_A      .......... .......... .......... .......... .......... 
+
+
+1ped_A      FHVNDADM.. .......NLA I.LPKDM... .PLENA...V MITDMMTTGF 
+2ohx_A      TVVDE.IS.. ........VA K.IDAAS... .PLEKV...C LIGCGFSTGY 
+1e3j_A      YVH.AADF.. ........CH K.LPDNV... .SLEEG...A LLE.PLSVGV 
+1vj0_A      IVL.DPET.. .......DVL K.VSEKD... .DLDVL...A MAMCSGATAY 
+1kol_A      VLVPYADF.. .......NLL K.LPDRD... KAMEKIRDLT CLSDILPTGY 
+1gu7_A      ALGNDDDFIK LPNPAQSKAN G.KPNGL... .TINQG...A TISVNPLTAY 
+1qor_A      HNIIA.DK.. ........AA I.LPAAI... .SFEQA...A ASFLKGLTVY 
+1iyz_A      VAVPK..G.. .......ALL P.LPEGL... .SPEEA...A AFPVSFLTAY 
+1o89_A      ARVKG.DW.. ........LV A.MPQGL... .DARKA...M IIGTAGFTAM 
+1vj1_A      AIL.D.GN.. .......GLE KVDPQLVDGH LSYFLG.... AIGXPGLTSL 
+
+
+1ped_A      H..GA.ELAD IQMG..SSV. VV.IGIGAVG LMGIAGAKLR GAGRIIGVGS 
+2ohx_A      G..SAVKVAK VTQG..STC. AV.FGLGGVG LSVIMGCKAA GAARIIGVDI 
+1e3j_A      H..AC.RRAG VQLG..TTV. LV.IGAGPIG LVSVLAAKAY GAF.VVCTAR 
+1vj0_A      H..AFDEYPE SFAG..KTV. VI.QGAGPLG LFGVVIARSL GAENVIVIAG 
+1kol_A      H..GA.VTAG VGPG..STV. YV.AGAGPVG LAAAASARLL GAAVVIVGDL 
+1gu7_A      L..MLTHYVK LTPG..KDWF IQNGGTSAVG KYASQIGKLL NFNSISVIRD 
+1qor_A      Y..LLRKTYE IKPD..EQF. LFHAAAGGVG LIACQWAKAL GAKLI.GTVG 
+1iyz_A      L..AL.KRAQ ARPG..EKV. LVQAAAGALG TAAVQVARAM GLR.VLAAAS 
+1o89_A      LCVMALEDAG VRPQ..DGEI VVTGASGGVG STAVALLHKL GYQVV.AVSG 
+1vj1_A      I..GVQEKGH ISAGSNQTX. VVSGAAGACG SLAGQIGHLL GCSRVVGICG 
+
+
+1ped_A      RPIC...VEA AKFYGATDIL NYK.....NG .......HIV DQVM...KLT 
+2ohx_A      NKDK...FAK AKEVGATECV NPQ.....DY K..K...PIQ EVLT...EMS 
+1e3j_A      SPRR...LEV AKNCGADVTL VVDPAKEEES .......SII ERIR...SAI 
+1vj0_A      SPNR...LKL AEEIGADLTL NRR.....ET .......SVE ERRKAIMDIT 
+1kol_A      NPAR...LAH AKAQGFEIAD LSL.....DT .......PLH EQIA...ALL 
+1gu7_A      RPNLDEVVAS LKELGATQVI TED.....QN NSREFGPTIK EWIK....QS 
+1qor_A      TAQK...AQS ALKAGAWQVI NYR.....EE .......DLV ERLK...EIT 
+1iyz_A      RPEK...LAL PLALGAEEAA TYA.....E. ........VP ERAK...A.W 
+1o89_A      REST...HEY LKSLGASRVL PRD.....EF A..ESR.PL. ..EK....QV 
+1vj1_A      TQEK..CLFL TSELGFDAAV NYK.....TG .......NVA EQLR...EAC 
+
+
+1ped_A      NGKGVDRVIM AGGGSETLS. .......... .....QAVSM VKPGGI.ISN 
+2ohx_A      NG.GVDFSFE VIGRLDTMV. .......... .....TALSC CQEAYGVSVI 
+1e3j_A      .GDLPNVTID CSGNEKCIT. .......... .....IGINI TRTGGT.LML 
+1vj0_A      HGRGADFILE ATGDSRALL. .......... .....EGSEL LRRGGF.YSV 
+1kol_A      GEPEVDCAVD AVGF.EARGH GHEGAKHEAP ATVLNSLMQV TRVAGK.IGI 
+1gu7_A      GG.EAKLALN CVGGKSS.T. .......... .....GIARK LNNNGLMLTY 
+1qor_A      GGKKVRVVYD SVGRDTW.E. .......... .....RSLDC LQRRGL.MVS 
+1iyz_A      .G.GLDLVLE VRGKE.VE.. .......... .....ESLGL LAHGGR.LVY 
+1o89_A      WA.G...AID TVGDKVL.A. .......... .....KVLAQ MNYGGC.VAA 
+1vj1_A      PG.GVDVYFD NVGGDISN.. .......... .....TVISQ XNENSH.IIL 
+
+
+1ped_A      INYHGSGDAL LIPRV..... ...E.WGCGM AH.KTIKGGL ..CPGG.... 
+2ohx_A      VGVPP..DSQ NLSMN..... ....PM.LLL SG.RTWKGAI ..FG.GF... 
+1e3j_A      VGMGSQMVTV PLV....... .....N.ACA RE.IDIKSVF ..R.YC.... 
+1vj0_A      AGVAVPQDPV PFKVY..... ...E.W.LVL KN.ATFKGIW ..VSDT.... 
+1kol_A      PGLYVTEDPG AVDAAAKIGS LSIR.FGLGW AKSHSFHTGQ ..TPVM.... 
+1gu7_A      GGMSFQPVTI PTSL...... .....Y.I.F KN.FTSAGFW ..VTELLKNN 
+1qor_A      FGNSSGAV.T GVNLG....I LNQKGS.LYV TR.PSLQGYI ..T......T 
+1iyz_A      IGAA..EAPI PPLR...... .......LMR RN.LAVLGFW ..LTPLLREG 
+1o89_A      CGLAG.GFTL PTTVM..... ....PF.I.L RN.VRLQGVD ..S..VM.TP 
+1vj1_A      ...C..PPPL PPAVEA.... .....I.RKE RN.ITRERFT VLNYK..... 
+
+
+1ped_A      .RLRAEMLRD MVV...YNRV DLSKLVTHVY HGFDHIEE.A LL...LMKDK 
+2ohx_A      ..KSKDSVPK LVADFMAKKF ALDPLITHV. LPFEKINE.G FD...LLR.S 
+1e3j_A      .NDYP.IALE MVA...SGRC NVKQLVTHS. FKLEQTVD.A FE...AARKK 
+1vj0_A      .SHFV.KTVS ITS...RNYQ LLSKLITHR. LPLKEANK.A LE...LMESR 
+1kol_A      .K.YNRALMQ AIM...WDRI NIAEVVGVQV ISLDDAPR.G YG...EF.D. 
+1gu7_A      KELKTSTLNQ IIAWYEEGKL T...DAKSI. ETLYDGTKPL HELYQDGVAN 
+1qor_A      REELTEASNE LFSLIASGVI KVDVAEQQK. YPLKDAQR.A HE...ILESR 
+1iyz_A      .ALVEEALGF LLP...RLGR ELRPVVGPV. FPFAEAEA.A FR...ALLDR 
+1o89_A      PERRAQAWQR LVADLPESFY T...QAAKE. ISLSEAPN.F AE...AIINN 
+1vj1_A      .DKFEPGILQ LSQWFKEGKL KVKETV..A. KGLENXGV.A FQ...SXXTG 
+
+
+1ped_A      PKDLIKAVVI ........L
+2ohx_A      G.ESIRTILT F........
+1e3j_A      ADNTIKVMIS CRQ......
+1vj0_A      ..EALKVILY P.E......
+1kol_A      AGVPKKFVID PHK..TFSA
+1gu7_A      S.KDGKQLIT Y........
+1qor_A      A.TQGSSLLI P........
+1iyz_A      G.HTGKVVVR L........
+1o89_A      Q.IQGRTLVK V........
+1vj1_A      G.NVGKQIVC ISEDSSL..
+

@@ -1,0 +1,264 @@
+PileUp
+
+
+
+   MSF:  749  Type: P    Check:  8773   .. 
+
+ Name: 1b8g_A oo  Len:  749  Check:  3917  Weight:  1.000
+ Name: 1lc5_A oo  Len:  749  Check:  4528  Weight:  1.000
+ Name: 1bw0_A oo  Len:  749  Check:   681  Weight:  1.000
+ Name: 1d2f_A oo  Len:  749  Check:  6537  Weight:  1.000
+ Name: 1dty_A oo  Len:  749  Check:  5983  Weight:  1.000
+ Name: 2dkb_ oo  Len:  749  Check:  4113  Weight:  1.000
+ Name: 2gsa_A oo  Len:  749  Check:  6344  Weight:  1.000
+ Name: 1ohv_A oo  Len:  749  Check:  1552  Weight:  1.000
+ Name: 1b5o_A oo  Len:  749  Check:  7252  Weight:  1.000
+ Name: 1fg3_A oo  Len:  749  Check:  2830  Weight:  1.000
+ Name: 1h1c_A oo  Len:  749  Check:  9926  Weight:  1.000
+ Name: 1jg8_A oo  Len:  749  Check:  9850  Weight:  1.000
+ Name: 1ax4_A oo  Len:  749  Check:  7659  Weight:  1.000
+ Name: 1ajs_A oo  Len:  749  Check:  7601  Weight:  1.000
+
+//
+
+
+
+1b8g_A      MLSRN..ATS .SYFLGWQEY ..EKNP.... ..YHEVHNTN GIIQMGLAEN 
+1lc5_A      LFNTA...HG .......... GNIREP.... ..ATVL.... .......... 
+1bw0_A      WDVSM.SNHA GLVFNPIRTV SDNAKPSPSP KP..IIKLSV G........D 
+1d2f_A      LLPFTISD.. .MDFA..... ...TAP.... .......... .......... 
+1dty_A      MTTDD...LA ...FD....E RHIWHP.... ..YTSM...T .........S 
+2dkb_       LNDDA...TF ..WRN....A RHHLVR.... ..YGGT.... F........E 
+2gsa_A      FKTIK.SD.. .EIFAA.... AQKLMPGGVS SPVRAFKSVG G........Q 
+1ohv_A      FDYDG..... ....P....L MKTEVP.... ..GPRSRELM .........K 
+1b5o_A      MRGLS...RR .......... VQAMKP.... ..SATV.... .......... 
+1fg3_A      TVTIT...DL ..ARE....N VRNLTP.... ..Y....... .......... 
+1h1c_A      LIAKR..AY. .......... .....P.... ..YETEKRD. .KTYLALNEN 
+1jg8_A      MIDLR..... ...SD....T ..VTKP.... ..TEEMRKAM .......... 
+1ax4_A      AKRI...... .......... .......... ...V...... .........E 
+1ajs_A      APPS...... .......... VFAEVP.... ..QA...... .........Q 
+
+
+1b8g_A      QLC....... ......F... .......... .......... ......DLLE 
+1lc5_A      .......... .........G IS........ .......... ....PDQLLD 
+1bw0_A      PT........ .......... .......... .......... .......... 
+1d2f_A      .......... .......... .......... .......... .......... 
+1dty_A      PLP....... ......VYPV VSA..EGCEL ILSD..GRR. ....LVDGMS 
+2dkb_       PMI.I..... .......E.. .RA..KGSFV YDAD..GRA. ....ILDFTS 
+2gsa_A      PIV....... ......FD.. .RV..KDAYA WDVD..GNR. ....YIDYVG 
+1ohv_A      QLNIIQNAEA VHFFCNYE.. .ES..RGNYL VDVD..GNR. ....MLDLYS 
+1b5o_A      .......... .........A VNAKALELR. .......RQ. ....GVDLVA 
+1fg3_A      .......... .......... .......... ..QS..ARRL GGNGDVWLNA 
+1h1c_A      PFP....... ......FP.. .......... .......E.. ......DL.. 
+1jg8_A      .......... .......... .......... .......... .......... 
+1ax4_A      PFR....... ......I... .KM...VEKI RVPSREERE. .........A 
+1ajs_A      PVL....... ......VF.. .KL..IADFR EDPD..PRK. ....VNLGVG 
+
+
+1b8g_A      SWLAK..... NPEAAAFK.K N...GE.SIF ...A..E.LA L......... 
+1lc5_A      FSANIN.PLG MPV..SV... ....KR.AL. ..IDNLD.CI E......... 
+1bw0_A      ...LDKNLLT SAA..QIK.K L...KE.AI. ..DSQ.E.CN G......... 
+1d2f_A      .......... ..C..IIE.A L...NQ.RL. ..MHG...VF G......... 
+1dty_A      SWWAAIHGYN HPQ..LNA.A M...KS.QI. ..DA..M.SH V....MFGEI 
+2dkb_       GQMSAVLGHC HPE..IVS.V I...GE.YAG ...KL...D. H......... 
+2gsa_A      TWGPAICGHA HPE..VIE.A L...KV.AM. ..EKG...TS .......... 
+1ohv_A      QISSIPIGYS HPA..LVK.L V...QQ.PQ. .......... .....NVST. 
+1b5o_A      LTAGEP.DFD TPE..HVKEA A...RR.AL. ..AQ..G.KT K......... 
+1fg3_A      N........E YPT......A V...EF.QLT ...QQ...TL N......... 
+1h1c_A      .......... ......VD.E V...FR.RLN ...SD.A.LR I......... 
+1jg8_A      ..AQA..... .......... .......... .......... .....EVGDD 
+1ax4_A      AL...KEAGY NPF..LLP.S SA.VYIDLLT DSGTNAMSDH QWAAMITGDE 
+1ajs_A      AY...RTDDC QPW..VLP.V VRKVEQ.RI. ..ANNSSLNH E......... 
+
+
+1b8g_A      .FQ..DYHGL ....PAFKK. ...A.MVDFM AEI....RGN KVTFD...P. 
+1lc5_A      .RY..PDADY ....FHLHQ. ...A.LARH. .......... .HQVPA.... 
+1bw0_A      .YF..PTVGS ...P.EARE. ...A.VATWW RNSFVHKEEL KSTIV...K. 
+1d2f_A      .YS...RWKN ...D.EFLA. ...A.IAHWF STQHY..... .TAID...S. 
+1dty_A      THA..P..AI ....ELCRK. ...L...... .......... .VAMTPQPL. 
+2dkb_       .LF..SEMLS ....RPVVD. ....LATRL. .......... .ANITPPGL. 
+2gsa_A      .F......GA ...P.CALE. ...NVLAEM. VNDAV..... ...PS...I. 
+1ohv_A      .FINRPALGI LPPENFVEKL RESL.LSVA. .......... .....PKGM. 
+1b5o_A      .YA..PPAGI ....PELRE. ...A.LAEKF RRE....NG. .LSVTP.... 
+1fg3_A      .RY..PECQP ....KAVIE. ....NYAQY. .......... .AGVKP.... 
+1h1c_A      .YY..DSP.D ....EELIE. ...K.ILSYL DT........ .DFLS...K. 
+1jg8_A      VYGEDPTI.. ....NELER. ...L.AAET. .......... ......FGK. 
+1ax4_A      AYA..GSRNY ....YDLKD. ...K.AKELF N......... ........Y. 
+1ajs_A      .YL..PILGL ....AEFRT. ...C.ASRLA LGD....D.. .....SPALQ 
+
+
+1b8g_A      ...NHLV.LT AGATSANETF I.F.CLADP. .....G.... .......... 
+1lc5_A      ...SWIL.AG NGETESIFTV A.S..GLK.. ....P..... .......... 
+1bw0_A      ...DNVV.LC SGGSHGILMA I.T.AICD.. ....AG.... .......... 
+1d2f_A      ...QTVV.YG PSVIYMVSEL I.R.QWSE.. ....TG.... .......... 
+1dty_A      ...ECVF.LA DSGSVAVEVA M.K.MALQYW DAKGEAR... .......... 
+2dkb_       ...DRALLLS TGA.ESNEAA IRM.AKLV.. ....TG.... .......... 
+2gsa_A      ...EMVR.FV NSGTEACMAV L.RLMRAY.. ....TG.... .......... 
+1ohv_A      ...SQLI.TM ACGSCSNENA F.K.TIFMWY RSKERGQSAF SKEELETCMI 
+1b5o_A      ...EETI.VT VGGSQALFNL F.Q.AILD.. ....PG.... .......... 
+1fg3_A      ...EQV.LVS RGADEGIELL I.R.AFCE.. ....PG.... .......... 
+1h1c_A      ...NNVS.VG NGADEII... ..Y.VXXLX. .....F.... .......... 
+1jg8_A      ...EAAL.FV PSGTMGNQVS I.M.AHTQR. .....G.... .......... 
+1ax4_A      ...DYII.PA HQGRGAENIL F.P.VLLKYK QKEGKAKN.. .......... 
+1ajs_A      EKRVGGV.QS LGGTGALRIG A.E.FLARWY NGTNNKDT.. .......... 
+
+
+1b8g_A      .......E.A VLIP.TPYYP GFDR...... ........D. LKWRTGVE.I 
+1lc5_A      .......R.R AMIV.TPGFA EYGR...... ........A. LA.QSGCE.I 
+1bw0_A      .......D.Y ALVP.QPGFP HYET...... ........V. CK.AYGIG.M 
+1d2f_A      .......E.G VVIH.TPAYD AFYK...... ........A. IE.GNQRT.V 
+1dty_A      .......D.R FLTF.RNGYH GDTFGA.... ........M. SV.CDPDNSM 
+2dkb_       .......K.Y EIVGFAQSWH GMTGAAASAT YSAGRKGVG. PA.AVGSF.A 
+2gsa_A      .......RDK IIKF.EGCYH GHAD...... ........MF LV.KAGSG.V 
+1ohv_A      NQAPGCPD.Y SILSFMGAFH GRTMGC.... ........L. AT.TH.SKAI 
+1b5o_A      .......D.E VIVL.SPYWV SYPE...... ........M. VR.FAGGV.V 
+1fg3_A      .......K.D AILYCPPTYG XY........ ......SVS. AE.TIGVE.C 
+1h1c_A      .......D.R SVFF.PPTYS CYRI...... ........F. AK.AVGAK.F 
+1jg8_A      .......D.E VILEADSHIF WYEVGA.... ........M. AV.LS...GV 
+1ax4_A      .........P VF...ISNFH FDTTAA.... ........H. VE.LN...GC 
+1ajs_A      .........P VY...VSSPT WENHNG.... ........V. FT.TA...GF 
+
+
+1b8g_A      VP..I..... ...HC.TSSN GF..QI.... .......... .......TE. 
+1lc5_A      RR........ W..SLREA.D GW..QL.... .......... .......TD. 
+1bw0_A      HF........ Y..NC.RPEN DW..EA.... .......... .......DL. 
+1d2f_A      MP........ V..ALEKQAD GW..FC.... .......... .......DM. 
+1dty_A      HS........ LWKGYLPE.N LF..APAPQ. ......SRMD GEWD.ERDM. 
+2dkb_       I......... ....PAPFTY RP..R....F .......ERN GAYDYLAELD 
+2gsa_A      AT........ L..GL.PSS. PG..VP.... .......... .......KK. 
+1ohv_A      HK........ I...DIPS.F DWPIAPFPRL KYPLEEFVKE NQQEEARCL. 
+1b5o_A      VE........ V..ETLPE.E GF..VP.... .......... .......DP. 
+1fg3_A      R......... ....TVPTLD NW..Q..... .......... ......LDL. 
+1h1c_A      LE..V..... ...PL.T... .......... .......... .......... 
+1jg8_A      MP........ H...PVPG.K N......... .......... GAMDP..... 
+1ax4_A      KAINIVTEKA F...DSET.Y .......... ......DDWK G....DFDI. 
+1ajs_A      K......... ....DIRS.Y .......... ......RYWD TEKR.GLDL. 
+
+
+1b8g_A      ...TALEE.. .AYQEAEKRN LRVKGVL.VT N.PSNPLGT. T......... 
+1lc5_A      ...A.ILE.. .A......LT PDLDCLF.LC T.PNNPTGL. L......... 
+1bw0_A      ...DEIRR.. .L......KD DKTKLLI.VT N.PSNPCGS. N......... 
+1d2f_A      ...GKLEA.. .VL.....AK PECKIML.LC S.PQNPTGK. V......... 
+1dty_A      ...VGFAR.. .LM...AAHR HEIAAVI.IE PIVQGAGGM. R......... 
+2dkb_       YAFDLIDR.. .Q.......S SGNLAAF.IA E.PILSSGG. I......... 
+2gsa_A      ...TTANTLT TPY....NDL EAVKALF.AE N.PGEIAGV. ILEPIVGNSG 
+1ohv_A      ...EEVED.. .LIVKYRKKK KTVAGII.V. EPIQSEGGDN H......... 
+1b5o_A      ...ERVRR.. .A......IT PRTKALV.VN S.PNNPTGA. V......... 
+1fg3_A      ...QGISD.. .K.......L DGVKVVY.VC S.PNNPTGQ. L......... 
+1h1c_A      .......K.. .DLRIPEVNV GEGDVVF.IP N.PNNPTGH. V......... 
+1jg8_A      ...DDVRK.. .AIRPRNIHF PRTSLIA.IE NTHNRSGGR. V......... 
+1ax4_A      ...KKLKE.. .NI...AQHG ADNIVAIVST VTCNSAGGQ. P......... 
+1ajs_A      ...QGFLS.. .DL....ENA PEFSIFVLHA CA.HNPTGT. D......... 
+
+
+1b8g_A      ...M..TRNE LYLLLSFVED KGIHLISDEI YSGT....AF SSPSF..... 
+1lc5_A      ...P..ERPL LQAIADRCKS LNINLILDEA FIDF....IP HETGF..... 
+1bw0_A      ...F..SRKH VEDIVRLAEE LRLPLFSDEI YAGM....VF KGKDP..... 
+1d2f_A      ...W..TCDE LEIMADLCER HGVRVISDEI HMDM....VW GEQPH..... 
+1dty_A      ..MY..HPEW LKRIRKICDR EGILLIADEI ATGF....GR TGKLF..... 
+2dkb_       ...IELPDGY MAALKRKCEA RGMLLILDEA QTGV....GR TGTMF..... 
+2gsa_A      FIVP..DAGF LEGLREITLE HDALLVFDEV MTGF....RI AYGGV..... 
+1ohv_A      ...A..SDDF FRKLRDISRK HGCAFLVDEV QTGG....GS TGKFW..... 
+1b5o_A      ...Y..PKEV LEALARLAVE HDFYLVSDEI YEHL....LY EGEHF..... 
+1fg3_A      ...I..NPQD FRTLLELTRG KA.IVVADEA YIEF....CP QASLA..... 
+1h1c_A      ...F..EREE IERILK.... TGAFVALDEA YYEF....H. .GESY..... 
+1jg8_A      ...V..PLEN IKEICTIAKE HGINVHIDGA RIFNAS..IA SG.VP..... 
+1ax4_A      ...V..SMSN LKEVYEIAKQ HGIFVVMDSA RFCENAYFIK A.RDPKYKNA 
+1ajs_A      ...P..TPEQ WKQIASVMKR RFLFPFFDSA YQGF....AS G.NLEKDAW. 
+
+
+1b8g_A      .....ISV.M EVLKDRNCDE NSEVWQRV.. .HVVYSL.SK DLGLPGFRVG 
+1lc5_A      .....IPA.L KDNP...... ......HI.. .WVLRSL.TK FYAIPGLRLG 
+1bw0_A      .....NATFT SVADFE.... ..T.TVPR.. .VILGGT.AX NLVVPGWRLG 
+1d2f_A      ......IPWS NVARG..... ......DW.. .ALLTSG.SK SFNIPALTGA 
+1dty_A      .....ACEHA EIAP...... ......D... ...ILCL.GK ALTGGTMTLS 
+2dkb_       .....ACQRD GV........ .......T.. .PDILTL.SK TLG.AGLPLA 
+2gsa_A      .....QE.KF GVTP...... .......... ..DLTTL.GK IIG.GGLPVG 
+1ohv_A      .....AHEH. ...W...... ......GLDD PADVMTF.SK KMM.....TG 
+1b5o_A      .....SPG.R VAPE...... ......HT.. .LTVNGA.AK AFAMTGWRIG 
+1fg3_A      ...GWLAEYP H......... .......L.. .AILRTL.SK AFALAGLRCG 
+1h1c_A      .....VDF.L K......... ...KYENL.. .AVIRTF.SK AFSLAAQRVG 
+1jg8_A      .....VKEY. ...A...... ......GY.. .ADSVMF.CL SXGLCA.PVG 
+1ax4_A      TIKEVIFDM. ...Y...... ......KY.. .ADALTMSAK XD..PLLNIG 
+1ajs_A      AIRYFVSEG. ...F...... ......EL.. .FCAQSF.SK NFGLYNERVG 
+
+
+1b8g_A      AIY.S....N DDMV.V...A AATK...... MSSFGLV.S. .SQTQ...H. 
+1lc5_A      YLV.N....S DDAAMA...R .MR......R Q..QMPW.SV NALAA...L. 
+1bw0_A      WLL.Y....V DPHG.NGPSF ......LE.G LKRVGML.VC GPCTVVQAA. 
+1d2f_A      YGIIE....N SSS...RDAY ......LS.A LKGRDGLSSP SVLALTAHI. 
+1dty_A      ATL.T....T REVA.E...T .ISDGEAGCF MH.GPTF.MG NPLACAAAN. 
+2dkb_       AIV.T....S AAIE.E...R .AHE..LG.Y LF.YTTH.VS DPLPAAVGL. 
+2gsa_A      AYG.G....K REIM.Q...L .VAP..AG.P MYQAGTL.SG NPLAMTAGI. 
+1ohv_A      GFF....H.K E....E...F ..RP..NAP. YRIFNTW.LG DPSKNLLLA. 
+1b5o_A      YAC.G....P KEVI.K...A .MA......S VSSQSTT.SP DTIAQ...W. 
+1fg3_A      FTL.A....N EEVI.N...L .LXK..V... ......I.AP YPLSTPVAD. 
+1h1c_A      YVV.A....S EKFI.D...A .YNR...... VRLPFNV.S. .YVSQ...X. 
+1jg8_A      SVV.V..G.D RDFI.E...R .ARK..ARK. MLGGGMR.QA GVLA...AA. 
+1ax4_A      GLV.AIRD.N EEIF.T...L .ARQ..RCV. P.MEGFV.TY GGLA...GR. 
+1ajs_A      NLT.VVAKEP DSIL.R...V .LSQ..MQK. I...VRV.TW SNPP...AQG 
+
+
+1b8g_A      LLS..A..ML SDKKL..TKN YIAENH...K RLKQ....RQ K.....KLVS 
+1lc5_A      AGE..V..AL QDSAW..QQA ....TW...H WLRE....EG A.....RFYQ 
+1bw0_A      LGE..A..LL NT..P...QE ....HL...D QIVAKIEESA M.....YLYN 
+1d2f_A      AA.......Y QQ..G...AP ....WL...D ALRIYLKDNL T.....YIAD 
+1dty_A      ASL..A..IL ESGDW..QQQ .....V...A DIEV...QLR E.....QLAP 
+2dkb_       RVL..D..VV QRD...GLVA ....RA...N VMGDRL...R R.....GLLD 
+2gsa_A      KTL..E..LL RQPGT...YE ....YL...D QITKRLSDGL ........LA 
+1ohv_A      .EVIN...II .KRED..... ....LLSNAA HAGKVLLTGL LDLQARYP.. 
+1b5o_A      ATL..E..AL TNQEA..SRA ....FV...E MAREAYRRRR D.....LLLE 
+1fg3_A      IAA..Q..AL SPQGIVAXRE ....RV...A QIIAE....R E.....YLIA 
+1h1c_A      FAK..V..AL DHREI..FE. ...ERT...K FIVE....ER E.....RXKS 
+1jg8_A      .GI....... .......... .....IALTK .MVDRLKEDH E..NARFLAL 
+1ax4_A      .DMAAMVQGL .EEGT..EEE YLHYRIGQVK YLG....... .........D 
+1ajs_A      ARIVAR..TL SDPEL..FHE ....WTGNVK TMADRILSMR SELRARL..E 
+
+
+1b8g_A      GLQK.S.G.I SC.L..NGNA GLFCWVDMRH LLRSN..T.F EAE....ME. 
+1lc5_A      ALCQ.L.P.L LT.V..YPGR ANYLLLRCER E......... ..D....ID. 
+1bw0_A      HIGECI.G.L AP.T..MPRG AMYLMSRIDL .EKYR..D.I KTD....VE. 
+1d2f_A      KMNAAFPE.L NW.Q..IPQS TYLAWLDLRP LNI....... .DD....NA. 
+1dty_A      ARDA.E.M.V AD.V..RVLG AIGVVETTHP VN........ ..M....AA. 
+2dkb_       LMER.F.DCI GD.V.....R GRGLLLGVEI VKDRR..T.K EPADGLGAK. 
+2gsa_A      IAQE.T.G.H AA.CGGQVSG MFGFFFTEGP VHNYE..DAK KSD....LQK 
+1ohv_A      .........Q FI.SR.VRGR GTFCSFDTPD E......... .......SI. 
+1b5o_A      GLTA.L.G.L KA.V..RPSG AFYVLMDTSP IAP....... .DE....VR. 
+1fg3_A      ALKE.I.PCV EQ.V..FDSE TNYILARFKA .S........ .......SA. 
+1h1c_A      ALRE.X.G.Y RI.T..D.SR GNFVFVFXEK EE........ .......... 
+1jg8_A      KLKE.I.G.Y SV.NP.EDVK TNMVILRTDN LK........ .......VN. 
+1ax4_A      RLRE.A.G.I PI.Q..YPTG GHAVFVDCKK LVPQIPGDQF PAQ....AV. 
+1ajs_A      ALKT.P.G.T WNHI..TDQI GMFSFTGLNP .......... .......KQ. 
+
+
+1b8g_A      ..LWKKIV.. .YEVHLNISP GSSCHCT... ........EP GWFRVCFA.. 
+1lc5_A      ...LQRR... LLTQRILIRS CANYPGL... ........DS RYYRVAIR.. 
+1bw0_A      ..FFEKL... LEEENVQVLP GTIFHA.... .........P GFTRLTTT.. 
+1d2f_A      ..LQKAL... IEQEKVAIMP GYTYGEE... ........GR GFVRLNAG.. 
+1dty_A      ...LQKF... FVEQGVWIRP FGKLIYL... ........MP P.....YI.. 
+2dkb_       ...ITRE... CMNLGLSMN. IVQLPGM... .........G GVFRIAPPLT 
+2gsa_A      FSRFHRG... MLEQGIYLAP SQF..E.... .........A GFTSLAH... 
+1ohv_A      ...RNKLISI ARNKGVMLGG CG........ ........D. KSIRFRPTLV 
+1b5o_A      ...AAER... LLEAGVAVVP GTDFAA.... .........F GHVRLSYA.. 
+1fg3_A      ...VFKS... LWDQGIILRD QNKQPSL... .........S GCLRITVG.. 
+1h1c_A      ...KERLLEH LRTKNVAVRS .....F.... .........R EGVRITIG.. 
+1jg8_A      ...AHGFIEA LRNSGVLANA VS........ ........D. TEIRLVTHKD 
+1ax4_A      ...INAL... YLESGVRAVE IGSFLLGRDP ATGEQKHADM EFMRLTIARR 
+1ajs_A      ...VEYL... INQKHIYLLP SG........ .......... ...RINMCG. 
+
+
+1b8g_A      .NLPERTLDL AMQ....... .......... .....RLKAF V.......G
+1lc5_A      .SA.AQN.ER LLA....... .......... .....ALRNV ........L
+1bw0_A      .RP.VEVYRE AVE....... .......... .....RIKAF CQRH..AA.
+1d2f_A      .CP.RSKLEK GVA....... .......... .....GLINA IR.A..VR.
+1dty_A      .IL.PQQLQR LTA....... .......... .....AVNRA VQDETFFCQ
+2dkb_       .VS.EDEIDL GLS....... .......... .....LLGQA IER....AL
+2gsa_A      ..T.EEDIDA TLA....... .......... .....AARTV MS....AL.
+1ohv_A      .FR.DHHAHL FL........ .......... ....NIFSDI LAD...F..
+1b5o_A      .TS.EENLRK ALE....... .......... .....RFARV ........L
+1fg3_A      .T..REESQR VID....... .......... .........A LRA...EQV
+1h1c_A      .KREE.N.DX ILR....... .......... .....ELEV. ........F
+1jg8_A      .VS.RNDIEE AL........ .......... ....NIFEKL FRKF..S..
+1ax4_A      VYT.NDHMDY IADALIGLKE KFATLKGLEF EYEPPVLRHF TARLKPI..
+1ajs_A      .LT.TKNLDY VA........ .......... ....TSIHEA VTKI..Q..
+

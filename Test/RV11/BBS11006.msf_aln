@@ -1,0 +1,98 @@
+PileUp
+
+
+
+   MSF:  356  Type: P    Check:  3807   .. 
+
+ Name: 1bbt_ac oo  Len:  356  Check:  3530  Weight:  1.000
+ Name: 1al2_ad oo  Len:  356  Check:  6685  Weight:  1.000
+ Name: 1b35_C oo  Len:  356  Check:  8738  Weight:  1.000
+ Name: 1bbt_ab oo  Len:  356  Check:  2930  Weight:  1.000
+ Name: 1mec_aa oo  Len:  356  Check:  7104  Weight:  1.000
+ Name: 1bbt_aa oo  Len:  356  Check:  4405  Weight:  1.000
+ Name: 1al2_ab oo  Len:  356  Check:  5290  Weight:  1.000
+ Name: 1al2_ac oo  Len:  356  Check:  5125  Weight:  1.000
+
+//
+
+
+
+1bbt_ac      YGKVFNPPRN QLPGRFTNLL DVAEA..C.. PTFL...RFE GGVPY..... 
+1al2_ad      NMMELAE..I DTMIPFDL.S A.TKKNTM.. E.MY...... .......... 
+1b35_C       SSTNEIETNE GLAGTSLDVM DLSRVLSI.. PNYW..DRFT WKTSD..... 
+1bbt_ab      YGYATAE..D FVSGPNTSGL E.TRVVQA.. ERFFKTHLFD WVT....... 
+1mec_aa      TDA.TA...D FVAQPVYL.. P.ENQTKV.. AFFY..DRSS PIGRFAVKSG 
+1bbt_aa      VTT.TVE..N YGGETQIQ.. R.RQHTDVSF ..I..MDRFV KVT....... 
+1al2_ab      PSD.TV...Q TRHVVQHR.. S.RSESSI.. ESFF..ARGA CVT....... 
+1al2_ac      RWPEYLR..D SEANPV.D.. Q.PTEPDVAA CRFYTLDTVS W.T....... 
+
+
+1bbt_ac      ........VT TKTDSDRVLA QFDMSL.... .AAKH..... .......... 
+1al2_ad      .....RVRLS DKPHTDDPIL CLSLSPASD. ...PR..... .......... 
+1b35_C       ........VI NTVLWDNYVS PFKVKPYSAT .ITDR..... .......... 
+1bbt_ab      .......... .......... .....SD... ........SF GRCHLLELP. 
+1mec_aa      SLESGFAPFS NKACPNSVIL ..TPGPQFDP .AYDQLRPQR LT.EIWGNG. 
+1bbt_aa      .......... .......... .....PQNQI NILDL..... .....MQVPS 
+1al2_ab      .......... ......IMTV ...DNPASTT .NK.....DK LF.AVWKIT. 
+1al2_ac      .......... .......... .....KE.SR ..GWW..... .....WKLPD 
+
+
+1bbt_ac      ..MSNTF... L.......AG LAQYYTQYSG TINLH..FMF TGPT..DAKA 
+1al2_ad      ..LSHT...M L.......GE ILNYYTHWAG SLKFT..FLF CGSM..MATG 
+1b35_C       ..FRCTH... M.......GK VANAFTYWRG SMVYT..FKF VKTQ..YHSG 
+1bbt_ab      .TDHKGV... Y.......GS LTDSYAYMRN GWDVE..VTA VGNQ..FNGG 
+1mec_aa      .NEETSEVFP LKTKQDYSFC LFSPFVYYKC DLEVT..LSP HT....SGAH 
+1bbt_aa      ....HTL... V.......GG LLRASTYYFS DLEIA..VKH EGD....... 
+1al2_ab      .YKDTVQ... L.......RR KLEFFTYSRF DMELT..FVV TANFTETNNG 
+1al2_ac      ALRDMGL... F.......GQ ..NMYYHYLG RSGYTVHVQC NASK..FHQG 
+
+
+1bbt_ac      .....RYMVA YAPPGMEPP. .......... ......KT.. .......... 
+1al2_ad      .....KLLVS YAPPGADPP. .......... ......KKR. .......... 
+1b35_C       .....RLRIS FIPYYYNTT. .......... ......IST. .....G.... 
+1bbt_ab      .....CLLVA MVPELCSI.. .......... ......QKR. .......... 
+1mec_aa      .....GLLVR WCPTGTPT.. .......... ......KPT. .......... 
+1bbt_aa      ........LT WVPNG..... .......... .......... ......APEK 
+1al2_ab      HALNQVYQIM YIPPGAPVP. .......... ......EKW. .......... 
+1al2_ac      .....ALGVF AVPEMCLAGD SNTTTMHTSY QNANPGEKGG TFTGTFTPDN 
+
+
+1bbt_ac      .......... .......... ..PEA..... ...AAHCIHA E.WDTGLNSK 
+1al2_ad      .......... .......... ..KE...... ...AMLGTHV I.WDIGLQSS 
+1b35_C       .......... .......... ..TPD..... ...VSRTQKI V.VDLRTSTA 
+1bbt_ab      .......... .......... ..ELY..... ..QLTLFPHQ F.INPRTNMT 
+1mec_aa      .......... .......... ..TQVLHEVS SLSEGRTPQV YSAGPGTSNQ 
+1bbt_aa      .......... .......... .......... .......... A.LDNTTNPT 
+1al2_ab      .......... .......... ..DDYTW... ..QTSSNPSI F.YTY.GTAP 
+1al2_ac      NQTSPARRFC PVDYLLGNGT LLGN...... ...AFVFPHQ I.INLRTNNC 
+
+
+1bbt_ac      .......FTF SIPYLSAADY TYTA.SDVAE .......... ....TTNV.. 
+1al2_ad      .......CTM VVPWISNTTY RQTI.DDS.. F......... .......TE. 
+1b35_C       .......VSF TVPYIGSRPW LYCI.RPESS W...LS.... ....KDNTDG 
+1bbt_ab      .......AHI TVPFVGVNRY DQYK.VHK.P WTLVVMVVAP ...LTVNTE. 
+1mec_aa      .......ISF VVPYNSPLSV LPAVWYNG.. HK.RFD.... ....NTGDLG 
+1bbt_aa      AYHKAPLTRL ALPYTAPHRV LATV.YNG.. E......... .......... 
+1al2_ab      .......ARI SVPYVGISNA YSHF.YDG.. FS.KVPLKDQ SAALGDSLYG 
+1al2_ac      .......ATL VLPYVNSLSI DSMVKHNN.. W......... .......... 
+
+
+1bbt_ac      .......QGW VCLFQIT... .HGK.....A DGDALVVLAS AGKDFELRLP 
+1al2_ad      .......GGY ISVFYQTR.. .IVVPLSTPR EMDIL.GFVS ACNDFSVRLL 
+1b35_C       ALMYNCVSGI VRVEVLNQ.. .LVAAQNVFS EIDVI.CEVN GGPDLEFAGP 
+1bbt_ab      .......... .......... .....GAPQ. .IKVY.AN.I APTNVHVAGE 
+1mec_aa      IAPNSD.FGT LFFA...... ....GTKPD. .IKFT.VY.L RYKNMRVFCP 
+1bbt_aa      .......... CRTLPT..SF NYG.AIKAT. .RVTE.LL.Y RMKRAETYCP 
+1al2_ab      AASLND.FGI LAVRVVND.. .HN.PTKVT. .SKIR.VY.L KPKHIRVWCP 
+1al2_ac      ........GI AI.LPLAPLN FAS.ESSPE. .IPIT.LT.I APMCCEFNGL 
+
+
+1bbt_ac      VDARA.
+1al2_ad      RDTT.H
+1b35_C       TCPRY.
+1bbt_ab      FPSK.E
+1mec_aa      RPTVFF
+1bbt_aa      RPLLAI
+1al2_ab      RPPRAV
+1al2_ac      RNIT.L
+

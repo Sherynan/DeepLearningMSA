@@ -1,0 +1,94 @@
+CLUSTAL FORMAT for T-COFFEE Version_13.45.60.cd84d2a [http://www.tcoffee.org] [MODE:  ], CPU=0.00 sec, SCORE=486, Nseq=7, Len=497 
+
+1sbp_           --K-DIQLLNV-SYDP-TRELYEQYNKAFSAHWKQ-ETGDNVVIDQSHGG
+1wod_           --G-KITVFAA-AS---L----TNAMQDIATQFKK-EKGVDVVSSFAS--
+1atg_           --E--LKVVTAT----NF----LGTLEQLAGQFAK-QTGHAVVISSGS--
+1mrp_           --D--ITVY-N-GQ---H----KEAATAVAKAFEQ-ETGIKVTLNSGK--
+1pot_           --N--NTLYFY-NW---T----EYVPPGLLEQFTK-ETGIKVIYSTYE-S
+1a7l_A          --EGKLVIWIN-GD-K-G----YNGLAEVGKKFEK-DTGIKVTVEHPD-K
+1eu8_A          IEE--GKIVFAVGGAPNE----IEYWKGVIAEFEKKYPGVTVELKRQA--
+                       :                    .   : :   *  *  .     
+
+1sbp_           SGKQATSVI-----N--GIEADTVTLALAYDVNAIAERGRIDKNWIK---
+1wod_           SSTLARQIE-----A--GAPADLFISADQKWMDYAVDKKAIDTATRQTLL
+1atg_           SGPVYAQIV-------NGAPYNVFFSADEKSPEKLDNQGFALPGSRFTYA
+1mrp_           SEQLAGQLK----EEGDKTPADVFYTEQTATFADLSEAGLLAPISEQT--
+1pot_           NETMYAKLK----TYKDG-AYDLVVPS-TYYVDKMRKEGMIQKIDKSK--
+1a7l_A          LEEKFPQVA----AT--GDGPDIIFWAHDRF-GGYAQSGLLAEITPD---
+1eu8_A          TDTEQRRLDLVNALRGKSSDPDVFLMD-VAWLGQFIASGWLEPLDDYVQ-
+                       :             : .                          
+
+1sbp_           ---------------------R----LPDDSAP---YTS-----TIVFL-
+1wod_           GNSLVVVAP-----------KA---SVQKDFTIDSKTNW-----TSLLNG
+1atg_           IGKLVLWSA-----------KP-G-LVDNQGKVLAGNGWRH---------
+1mrp_           --------IQQTA---------------QKGV---PLA------------
+1pot_           --------LTNFSNLDPDMLNKPFDPNNDYSI---PYIW-----GATAI-
+1a7l_A          ---------------------K---AFQDKLY---PFTW-----DAVRYN
+1eu8_A          ----------------------------KDN-YDLSVFFQSVINLADKQG
+                                            .                     
+
+1sbp_           ------------------VR-KGN-----PKQIHDWNDLIKP-------G
+1wod_           GRL-AVGDPEHVPAG--IYAKEAL-----QK-LGAWD-------------
+1atg_           --IAIS-NPQIAPYGL--AGTQVLTH------------------------
+1mrp_           -------------------------------PKKDWIALS----------
+1pot_           -----------------GVNGDAV----DPKSVTSWADLWKP-------E
+1a7l_A          GKL-IA-YPIAVEALSLIYNKDLL-----PNPPKTWEEIPALDKELKAKG
+1eu8_A          GKL-YA-LPVYIDAGLLYYRKDLLEKYGYSKPPETWQELVEMAQKIQSGE
+                                                                  
+
+1sbp_           ---VSVITPNPKSS-------GG-----ARWN-------------YLAAW
+1wod_           --------------------------------------------------
+1atg_           --------------------------------------------------
+1mrp_           GRSRVVVY-DHTKLSEKDMEKSVLDYATPKWK---------------GKI
+1pot_           YKGSLLLTDDAREVFQMAL----------------------------RKL
+1a7l_A          ---KSALMFNLQE--------PY-----FTWP-------------LIAAD
+1eu8_A          ---RE-TNPNFW----------G-----FVWQGKQYEGLVCDFVEYVYSN
+                                                                  
+
+1sbp_           -GYALHHNNN------------DQ-AKAEDFVKALFKNVEVLDS--GARG
+1wod_           ---------------------------------TLSP--KLAPA--EDVR
+1atg_           ----------------------------LGLLDKLTAQERIVEA--NSVG
+1mrp_           -GYVSTSG--AFLEQVVALSKMKGDKVALNWLKGLKENGKLYAK--NS--
+1pot_           -GYSGNTT------------DPKEIEAAYNELKKLMPNVAAFNS--DN--
+1a7l_A          GGYAFKYENGKYDIKDVGVDN-AGAKAGLTFLVDLIKNKHMNADTDYSI-
+1eu8_A          GGSLGEFKDGKWVPT---LNKPEN-VEALQFMVDLIHKYKISP-------
+                                                  *               
+
+1sbp_           STNTFVERGIGDVLI-----------AWEN-------EALLA-TNELGKD
+1wod_           GALALVERNEAPLGI-----------VYGS-------DAVAS-K---G-V
+1atg_           QAHSQTASGAADLGFVA------------------LAQIIQAAA---K-I
+1mrp_           VALQAVENGEVPAAL-----------INNYYWY----NLAKE-K---G-V
+1pot_           PANPYME-GEVNLGM-----------IWNGSAF-----VARQ-A---G-T
+1a7l_A          -AEAAFNKGETAMTI-----------NGPWAWS----NIDTS-K---V-N
+1eu8_A          -PNTYTEMTEEPVRLMFQQGNAAFERNWPYAWGLHNADDSPV-K---G-K
+                 .            :                                   
+
+1sbp_           KFEIVTPS-ESIL-AEPTV-SVVD-KVVEKKDTKAVAEAYLK-YLYSPEG
+1wod_           KVVATFPE-DSH----KKV-E-YPVAVVE-GHNNATVKAFYD-YLKGPQA
+1atg_           PGSHWFPPAN-Y-----YEPIVQQAVITKSTAEKANAEQFMS-WMKGPKA
+1mrp_           ENLKSRLYFVRHQDPGALV-SYSGAAVLKASKNQAEAQKFVD-FLASKKG
+1pot_           PID-----VVWPKE-GGIF-WMDSLAIPANAKNKEGALKLIN-FLLRPDV
+1a7l_A          YGVTVLPTFKGQP-SKPFV-GVLSAGINAASPNKELAKEFLENYLLTDEG
+1eu8_A          VGVAPLPHFPGHK-SAATL-GGWHIGISKYSDNKALAWEFVK-FVESYSV
+                                          :      :  .    . ::   . 
+
+1sbp_           QEIA-AKNF-YRPRDADVA-KKYD-DAFPKLKLF-TIDEVFGGWAKAQKD
+1wod_           AEIF--KRY-GFT-------------------------------------
+1atg_           VAII-KAAGYVLP-------------------------------------
+1mrp_           QEALVAARA-EYPLRADVV-SPFNLEPYEKLEAP-VVS---AT-------
+1pot_           AKQV-AETI-GYPTPNLAARKLLSP-EVANDK---TLY---PDAETIKNG
+1a7l_A          LEA---VNK-DKPLGAVAL-KSYE-EELAKDP---RIA---ATMENAQKG
+1eu8_A          QKGF-AMNLGWNPGRVDVY--DDP-AVVSKSPHLKELR---AVFENAVPR
+                            .                                     
+
+1sbp_           HF-----------------------ADGGTFDQI---S-K-------
+1wod_           -------------------------------------IK--------
+1atg_           ----------------------------------------------Q
+1mrp_           TAQDKEH-AI------------------KLIEEAG--LK--------
+1pot_           EWQNDVGAAS------------------SIYEEYYQKLKA------G
+1a7l_A          EIMPNIPQMSAFWYA-VRTAVINAASGRQTVDEA---LKD-------
+1eu8_A          PIVPYYPQLSEIIQKYVNSALAGKISPQEALDKA---QKEAEELVKQ
+                                                               
+
+
+

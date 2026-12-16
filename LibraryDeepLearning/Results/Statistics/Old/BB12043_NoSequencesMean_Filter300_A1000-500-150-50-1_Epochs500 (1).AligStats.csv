@@ -1,0 +1,2 @@
+TestName;TestDate;Subset;TCoffe_TCS_score;TCoffe_Time;TCoffe_Align_Time;DNN_TCS_score;DNN_TC_Time;DNN_Align_Time;LibPairs;LibEntries;LibSize;SeqNumber;SeqMaxLength;SeqMinLength;SeqMeanLength;TotalEpochs;CurrentEpoch;Loss;TrainingTime;TrainMeanError;TrainMeanErrorSquared;TrainMeanErrorPer;TrainMeanSquaredErrorPer;TCoffe__Time
+TC_Progress_Embedding;22/07/2022;BB12043;966,000000;;0,820000;435,000000;0,000000;10,050000;561;395639;6,098389;1;58727;58727;58727,000000;500;20;0,083115;0,000000;267,272314;333,469449;0,267540;0,333803;0,000000

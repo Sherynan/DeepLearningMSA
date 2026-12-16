@@ -1,0 +1,41 @@
+PileUp
+
+
+
+   MSF:   73  Type: P    Check:   659   .. 
+
+ Name: 1cb9_A oo  Len:   73  Check:  8258  Weight:  1.000
+ Name: 1kba_A oo  Len:   73  Check:  1055  Weight:  1.000
+ Name: 1fas_ oo  Len:   73  Check:  4947  Weight:  1.000
+ Name: 1drs_ oo  Len:   73  Check:  4216  Weight:  1.000
+ Name: 1cod_ oo  Len:   73  Check:  7579  Weight:  1.000
+ Name: NXL3_OPHHA oo  Len:   73  Check:  2837  Weight:  1.000
+ Name: CADO_BUNCA oo  Len:   73  Check:  7217  Weight:  1.000
+ Name: NXSH_BUNMU oo  Len:   73  Check:  5925  Weight:  1.000
+ Name: TXM2_NAJKA oo  Len:   73  Check:  8625  Weight:  1.000
+
+//
+
+
+
+1cb9_A          LKCKKL..VP ....LFSKTC PAGKNLCYKM FMVA....AP .HVPVKRGCI 
+1kba_A          RTCLIS..PS S....TPQTC PNGQDICFLK AQCDKFCSIR .GPVIEQGCV 
+1fas_           TMCYSH..TT TSR.AILTNC ..GENSCYRK SRRH....PP .KMVLGRGCG 
+1drs_           RICYNH..LG TKP.PTTETC Q..EDSCYKN IWTF...... .DNIIRRGCG 
+1cod_           LECHNQ..QS SQT.PTTTGC SGGETNCYKK RWRD....HR .GYRTERGCG 
+NXL3_OPHHA      TKCYVT..PD V....KSETC PAGQDLCYTE TWCVAWCTVR .GKRVSLTCA 
+CADO_BUNCA      MKCKICNFDT CRA.GELKVC ASGEKYCFKE SWRE....AR .GTRIERGCA 
+NXSH_BUNMU      IICRTR..DT YQIPITFTNC EEG.HVCYKY STTE....TP NRILIHRGCA 
+TXM2_NAJKA      LTCVKE..KS IFG.VTTEDC PDGQNLCFKR WHMI....VP GRYKKTRGCA 
+
+
+1cb9_A          DVCPKSSL.L VKYVCCNT.D KCN
+1kba_A          ATCPQFRSNY RSLLCCTT.D NCN
+1fas_           ..CPPGDD.Y LEVKCCTSPD KCN
+1drs_           CFTPRGDM.. PGPYCCES.D KCN
+1cod_           ..CPSVKN.G IEINCCTT.D RCN
+NXL3_OPHHA      AICPIVPP.K VSIKCCST.D ACG
+CADO_BUNCA      ATCPKGSVYG LYVLCCTT.D DCN
+NXSH_BUNMU      AKCPK....R LRVICCST.D KCN
+TXM2_NAJKA      ATCPIAEN.R DVIECCST.D KCN
+

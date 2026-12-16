@@ -1,0 +1,27 @@
+# Lanzar trabajo SGE (cuenta: deepmsa, 	cwd: /home/deepmsa/DeepLearningMSA/LibraryDeepLearning)
+qsub Jobs/array_deepmsa_ref_job_node.sh 
+
+# Ficheros salida trabajos [Babel]: 
+# Ficheros estadisticas trabajos (individuales y medias) [Babel]: 
+	/hadoop/HDFSdisks/data2/DeepMSA/Results/Output/$JobId/*.AligStats.csv
+	/hadoop/HDFSdisks/data2/DeepMSA/Results/Output/$JobId/*.AligStats_Mean.csv
+
+# Datasets alineamientos Balibase [Babel]: /hadoop/HDFSdisks/data2/Balibase
+
+# Concatenar todos los ficheros de media de resultados para una referencia y JobId  [Babel]:
+bash Jobs/concatenar_resultados_mean.sh /hadoop/HDFSdisks/data2/DeepMSA/Results/Output/1049/ LibDNN_Balibase_R1-5_Node_RV11_A1000-1500-500-100-1_Epochs2000_Teci70_Lr0.0001.AligStats_Mean.csv
+
+# Concatenar todos los ficheros de resultados para una referencia  [Babel]:
+bash Jobs/concatenar_todos_resultados.sh /hadoop/HDFSdisks/data2/DeepMSA/Results/Output/1048/ LibDNN_Balibase_R1-5_Node_RV11_A1000-1500-500-100-1_Epochs2000.AligStats.csv
+
+
+# GitHub
+
+# Añadir fichero al proyecto github 
+git add <ficheros>
+
+# Crear commit con mensaje y subir cambios al github [home:mac]
+git commit -a -m "Add scripit to concatenate results" ; git push git@github.com:Sherynan/DeepLearningMSA.git 
+
+# Sincronizar/Bajar cambios sin tag [Babel]
+git pull --no-edit

@@ -1,0 +1,8 @@
+Ideas para analizar:
+  - Ampliar datos entrenamiento replicado aleatoriamente entradas
+  ++ Modificar modelo para convertirlo en un clasificador: Entrada: Residuos, Salida: Niveles de Score -5, 5
+  + Incorporar conjunto de validación y test a los datos: https://phuijse.github.io/MachineLearningBook/contents/neural_networks/pytorch2.html
+        train_set, valid_set, test_set = data.random_split(dataset, [600, 200, 200], generator=torch.Generator().manual_seed(1234))
+        train_loader = data.DataLoader(train_set, shuffle=True, batch_size=32)
+        valid_loader = data.DataLoader(valid_set, shuffle=False, batch_size=128)
+        test_loader = data.DataLoader(test_set, shuffle=False, batch_size=128)

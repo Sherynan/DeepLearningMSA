@@ -1,0 +1,7 @@
+DDnnLibraryHome = './'
+DOutputHome = '/hadoop/HDFSdisks/data2/DeepMSA/'
+DSequencesDirectory = '../Test/'
+DBalibaseHome = '/Users/nando/Documents/Nando/Investigacion/Balibase'
+DBaliscorePgm = DBalibaseHome + 'BAliBASE_R1-5/bali_score_src/bali_score'
+DTCoffeePgm = '/home/tcoffee/T-COFFEE_11/bin/t_coffee'
+DTimeOutputDir: str = DOutputHome+'OutputTimes/'

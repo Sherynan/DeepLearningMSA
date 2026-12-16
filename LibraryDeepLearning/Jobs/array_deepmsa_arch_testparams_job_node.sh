@@ -70,7 +70,7 @@ PATRON="*.tc_pri_lib"
 # Configuración Entrenamiento
 EPOCAS="2000"
 BATCHS_SIZE="1000"
-ARCHITETURE = "	-gls 1000 1500 500 100 1 \
+ARCHITECTURE=" 	-gls 1000 1500 500 100 1 \
 				-gld 0.01 0.005 0.005 0.001 0 \
 			   	-glt linear linear linear linear linear \
 			   	-gla relu relu relu relu relu"
@@ -109,7 +109,7 @@ else
 
 	echo "python .DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}" $DATASET \
 			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_Arch" -a generic -ai 6 -ao 1 -el \ 
-			--embedding_dims 10 ${ARCHITETURE} --dropout 0.005 -b $BATCHS_SIZE  \
+			--embedding_dims 10 ${ARCHITECTURE} --dropout 0.005 -b $BATCHS_SIZE  \
 			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv ${TECV} --teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
 			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}.AligStats.csv" \
 			--n_stats_name ParameterTesting_ArchSize_${JOB_NAME} --n_add_neural_stats \
@@ -119,7 +119,7 @@ else
 
 	python ./DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}" $DATASET \
 			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_Arch" -a generic -ai 6 -ao 1 -el \
-			--embedding_dims 10 ${ARCHITETURE} --dropout 0.005 -b $BATCHS_SIZE  \
+			--embedding_dims 10 ${ARCHITECTURE} --dropout 0.005 -b $BATCHS_SIZE  \
 			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv ${TECV} -teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
 			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}.AligStats.csv" \
 			--n_stats_name ParameterTesting_ArchSize_${JOB_NAME} --n_add_neural_stats \

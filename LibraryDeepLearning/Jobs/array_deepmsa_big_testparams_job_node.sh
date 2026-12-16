@@ -10,7 +10,7 @@
 #$ -cwd 
 
 ## The  name  of  the  job.
-#$ -N BigTestParams_ArchSize_2000_Node
+#$ -N ParamTest_ArchSize_2000_Node
 
 ## Reserve full node.
 #$ -pe smp 16
@@ -26,7 +26,7 @@
 ##$ -o ~/DeepLearningMSA/LibraryDeepLearning/Jobs/output/$JOB_NAME.o$JOB_ID
 
 # Indicar a SGE que se trata de un trabajo conjunto, con "tareas“ numeradas 1 a 25:
-#$ -t 3-4
+#$ -t 1-2
 
 # Definir variables de entorno
 DEEPMSA_HOME=$HOME"/DeepLearningMSA"
@@ -36,9 +36,10 @@ BALIBASE_DIR=$TEST_HOME"/Balibase"
 #REFERENCIA="RV11"
 #DIRECTORIO="${BALIBASE_DIR}${BALIBASE_DATASET}/${REFERENCIA}"
 TEST_DIR="/Test"
-TEST="Big_Params_Test"
+TEST="Arch_Test"
 DIRECTORIO="${BALIBASE_DIR}${TEST_DIR}/${TEST}"
 RESULTS_DIR="${TEST_HOME}/DeepMSA/Results"
+OUTPUT_DIR="${TEST_HOME}/DeepMSA/Output"
 EXCLUDE_DIRS="--exclude .git --exclude *.pth --exclude ${DEEPMSA_HOME}/.git --exclude ${DEEPMSA_HOME}/LibraryDeepLearning/Output/Models/"
 
 ## Sincronizar código front-end con nodos workers/slaves
@@ -69,14 +70,17 @@ PATRON="*.tc_pri_lib"
 # Configuración Entrenamiento
 EPOCAS="2000"
 BATCHS_SIZE="1000"
-ARCHITETURE="-gls 1000 1500 500 100 1 \
-			   -gld 0.01 0.005 0.005 0.001 0 \
-			   -glt linear linear linear linear linear \
-			   -gla relu relu relu relu relu"
+ARCHITETURE = "	-gls 1000 1500 500 100 1 \
+				-gld 0.01 0.005 0.005 0.001 0 \
+			   	-glt linear linear linear linear linear \
+			   	-gla relu relu relu relu relu"
 EXPERIMENTE_NAME="BALIBASE_${REFERENCIA}"
 EXPERIMENTE_NAME="BALIBASE"
-TECI="40"
+TECI="100"
+TECV="0.005"
 LEARNING_RATE="0.0001"
+EXECS_NUMBER="2"
+RANDOM="--random_seed"
 
 
 ## Change working directory
@@ -103,25 +107,25 @@ else
 	echo "Procesando $SGE_TASK_IDº fichero $DATASET con nombre $NAME en el nodo "`hostname`
 	mkdir "${RESULTS_DIR}/Output/${JOB_ID}"
 
-	echo "python .DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}" $DATASET \
-			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_A1000-1500-500-100-1" -a generic -ai 6 -ao 1 -el \ 
+	echo "python .DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}" $DATASET \
+			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_Arch" -a generic -ai 6 -ao 1 -el \ 
 			--embedding_dims 10 $ARCHITETURE --dropout 0.005 -b $BATCHS_SIZE  \
-			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv 0.10 --teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
-			--n_alignment --n_align_dir "${RESULTS_DIR}/Output/Alignments/" --n_stats --n_stats_file "${RESULTS_DIR}/Output/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}.AligStats.csv" \
-			--n_stats_name ParameterTesting_${JOB_NAME} --n_add_neural_stats \
-			--training_executions_number 3 --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
-			--do_testing -tn ParameterTesting_Big_TrainingSet_ArchSize --t_show_stats --t_add_stats \
-			--random_seed "
+			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv ${TECV} --teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
+			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}.AligStats.csv" \
+			--n_stats_name ParameterTesting_ArchSize_${JOB_NAME} --n_add_neural_stats \
+			--training_executions_number ${EXECS_NUMBER} --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
+			--do_testing -tn ParameterTesting_ArchSize --t_show_stats --t_add_stats \
+			${RANDOM} "
 
-	python ./DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}" $DATASET \
-			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_A1000-1500-500-100-1" -a generic -ai 6 -ao 1 -el \
+	python ./DNN-TCoffee_v1.py --experiment_name "Library${JOB_NAME}_${NAME}_Epochs${EPOCAS}_Teci${TECI}_Tecv${TECV}_Lr${LEARNING_RATE}" $DATASET \
+			-o "${RESULTS_DIR}/NewLibs/${RESULTS_FILE_NAME}.new_Arch" -a generic -ai 6 -ao 1 -el \
 			--embedding_dims 10 $ARCHITETURE --dropout 0.005 -b $BATCHS_SIZE  \
-			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv 0.10 -teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
-			--n_alignment --n_align_dir "${RESULTS_DIR}/Output/Alignments/" --n_stats --n_stats_file "${RESULTS_DIR}/Output/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}.AligStats.csv" \
-			--n_stats_name ParameterTesting_${JOB_NAME} --n_add_neural_stats \
-			--training_executions_number 3 --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
-			--do_testing -tn ParameterTesting_Big_TrainingSet_ArchSize --t_show_stats --t_add_stats \
-			--random_seed
+			--training_end_cond byAccuracyThreshold -e $EPOCAS -tecv ${TECV} -teci ${TECI} --optimizer adam -dn --learning_rate  ${LEARNING_RATE} \
+			--n_alignment --n_align_dir "${OUTPUT_DIR}/Alignments/" --n_stats --n_stats_file "${OUTPUT_DIR}/${JOB_ID}/${RESULTS_FILE_NAME}_Epochs${EPOCAS}_Teci${TECI}_Lr${LEARNING_RATE}.AligStats.csv" \
+			--n_stats_name ParameterTesting_ArchSize_${JOB_NAME} --n_add_neural_stats \
+			--training_executions_number ${EXECS_NUMBER}  --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
+			--do_testing -tn ParameterTesting_ArchSize --t_show_stats --t_add_stats \
+			${RANDOM}
 
 fi
 

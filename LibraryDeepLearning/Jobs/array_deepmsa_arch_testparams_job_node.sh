@@ -70,10 +70,10 @@ PATRON="*.tc_pri_lib"
 # Configuración Entrenamiento
 EPOCAS="2000"
 BATCHS_SIZE="1000"
-ARCHITECTURE=" 	-gls 1000 1500 500 100 1 \
-				-gld 0.01 0.005 0.005 0.001 0 \
-			   	-glt linear linear linear linear linear \
-			   	-gla relu relu relu relu relu"
+ARCHITECTURE="-gls 1000 1500 500 100 1 \
+			   -gld 0.01 0.005 0.005 0.001 0 \
+			   -glt linear linear linear linear linear \
+			   -gla relu relu relu relu relu"
 EXPERIMENTE_NAME="BALIBASE_${REFERENCIA}"
 EXPERIMENTE_NAME="BALIBASE"
 TECI="100"

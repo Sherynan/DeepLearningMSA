@@ -51,12 +51,12 @@ then
 	# Sincronizar archivo trabajo con respecto archivos front-end (copiar modificaciones código)
 	echo "Synchronizing source files to "`hostname`
 	echo "sync -rvz --exclude $EXCLUDE_DIRS -e ssh babel.udl.cat:"${DEEPMSA_HOME}/" $DEEPMSA_HOME"
-	rsync -rvz $EXCLUDE_DIRS -e ssh babel.udl.cat:"${DEEPMSA_HOME}/" $DEEPMSA_HOME
+	rsync -rqz $EXCLUDE_DIRS -e ssh babel.udl.cat:"${DEEPMSA_HOME}/" $DEEPMSA_HOME
 
 	# Sincronizar Balibase Datasets.
 	echo "Synchronizing Balibase Datasets ($BALIBASE_DIR) files to "`hostname`
 	echo "rsync -rvz -e ssh babel.udl.cat:"${BALIBASE_DIR}/" $BALIBASE_DIR"
-	rsync -rvz -e ssh babel.udl.cat:"${BALIBASE_DIR}/" $BALIBASE_DIR
+	rsync -rqz -e ssh babel.udl.cat:"${BALIBASE_DIR}/" $BALIBASE_DIR
 fi
 
 ## Activate micromamba python environment
@@ -135,11 +135,11 @@ if [ [`hostname` != "babel.udl.cat"] ]
 then
 	# Sincronizar archivos worker con los archivos front-end (copiar modificaciones resultados)
 	echo "Synchronizing archivos worker from "`hostname`
-	rsync -rvz $EXCLUDE_DIRS -e ssh "${DEEPMSA_HOME}/" babel.udl.cat:$DEEPMSA_HOME
+	rsync -rqz $EXCLUDE_DIRS -e ssh "${DEEPMSA_HOME}/" babel.udl.cat:$DEEPMSA_HOME
 
 	# Sincronizar resultados worker (copiar modificaciones resultados)
 	echo "Synchronizing results files from "`hostname`
-	rsync -rvz -e ssh "${RESULTS_DIR}/" babel.udl.cat:$RESULTS_DIR
+	rsync -rqz -e ssh "${RESULTS_DIR}/" babel.udl.cat:$RESULTS_DIR
 fi
 
 echo "Job $JOB_NAME ($JOB_ID:$SGE_TASK_ID) done on "`hostname`

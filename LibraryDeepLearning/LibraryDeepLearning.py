@@ -4043,6 +4043,8 @@ class LibraryDeepLearning():
             print('StatisticsFile: ', args.StatisticsFile)
             self.StatisticsFile = Path(self.DStatisticsDirectory+args.StatisticsFile)
             #print(self.StatisticsFile.resolve())
+            print('StatisticsFile2: ', args.StatisticsFile)
+
 
         if (args.StatisticsTestName):
             print('StatisticsTestName: ', args.StatisticsTestName)

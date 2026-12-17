@@ -4045,13 +4045,8 @@ class LibraryDeepLearning():
             print('StatisticsFile2: ', self.DStatisticsDirectory+args.StatisticsFile)
             self.StatisticsFile = Path(self.DStatisticsDirectory+args.StatisticsFile)
             #print(self.StatisticsFile.resolve())
-            statistics_path = Path(args.StatisticsFile)
-            self.StatisticsFile = (
-                statistics_path
-                if statistics_path.is_absolute()
-                else Path(self.DStatisticsDirectory) / statistics_path
-            )
-            print('StatisticsFile3: ', self.StatisticsFile.name)
+            print('StatisticsFile3: ', self.StatisticsFile.absolute())
+            print('StatisticsFile3: ', self.StatisticsFile.revolve())
 
 
 

@@ -12,5 +12,5 @@ echo "$DIRECTORIO_RESULTS/$PATRON" >&2
     for f in "$DIRECTORIO_RESULTS"/$PATRON; do
         echo "concatenando fichero $f." >&2
         sed -n '2,$p' "$f"
-    done | sort -t';' -k4,4 -d
+    done 
 ) > $DIRECTORIO_RESULTS/$RESULTS_FILENAME

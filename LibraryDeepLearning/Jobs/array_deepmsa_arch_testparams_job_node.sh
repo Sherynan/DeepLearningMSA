@@ -26,7 +26,7 @@
 ##$ -o ~/DeepLearningMSA/LibraryDeepLearning/Jobs/output/$JOB_NAME.o$JOB_ID
 
 # Indicar a SGE que se trata de un trabajo conjunto, con "tareas“ numeradas 1 a 25:
-#$ -t 1-2
+#$ -t 1-4
 
 # Definir variables de entorno
 DEEPMSA_HOME=$HOME"/DeepLearningMSA"

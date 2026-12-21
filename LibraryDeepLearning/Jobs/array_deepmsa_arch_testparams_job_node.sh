@@ -40,6 +40,7 @@ TEST="Arch_Test"
 DIRECTORIO="${BALIBASE_DIR}${TEST_DIR}/${TEST}"
 RESULTS_DIR="${TEST_HOME}/DeepMSA/Results"
 OUTPUT_DIR="Output/"
+OUTPUT_HOME=$TEST_HOME"/"${OUTPUT_DIR}
 EXCLUDE_DIRS="--exclude .git --exclude *.pth --exclude ${DEEPMSA_HOME}/.git --exclude ${DEEPMSA_HOME}/LibraryDeepLearning/Output/Models/"
 
 ## Sincronizar código front-end con nodos workers/slaves
@@ -127,6 +128,8 @@ else
 			--training_executions_number ${EXECS_NUMBER}  --n_add_stats --library_normalized --dataset_normalized -dnt MaxMin \
 			--do_testing -tn ParameterTesting_ArchSize --t_show_stats --t_add_stats \
 			${RANDOM_SEED}
+
+	cp -r ${JOB_ID} "${RESULTS_DIR}/Statistics/"
 
 fi
 

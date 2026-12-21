@@ -119,6 +119,7 @@ class TTrainingEndConditionType(Enum):
     EndbyAccuracyThreshold = 'byAccuracyThreshold'
     EndbyLossThreshold = 'byLossThreshold'
     EndbyAccuracyLossThreshold = 'byAccuracyLossThreshold'
+    EndbyAccuracyThresholdandLoss = 'byAccuracyThreshold_&_Loss'
 
 
 # type = PathType(exists=True, type='dir')
@@ -1981,7 +1982,8 @@ class LibraryDeepLearning():
             if ((self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyThreshold or
                    self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracy or
                    self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLoss or
-                   self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLossThreshold)
+                   self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLossThreshold or
+                   self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyThresholdandLoss)
                   and error < BestAccuraccy):
                     BestAccuraccy = error
                     BestEpoch = self.CurrentEpoch
@@ -1991,7 +1993,8 @@ class LibraryDeepLearning():
             if ( (self.TrainingEndCondition == TTrainingEndConditionType.EndbyLossThreshold or
                     self.TrainingEndCondition == TTrainingEndConditionType.EndbyLoss or
                     self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLoss or
-                   self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLossThreshold)
+                   self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLossThreshold or
+                   (self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyThresholdandLoss and  BestEpoch != self.CurrentEpoch ) )
                    and loss < BestLost):
                     BestLost = loss
                     BestEpoch = self.CurrentEpoch
@@ -2038,6 +2041,10 @@ class LibraryDeepLearning():
             if (self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyLossThreshold and
                 ((self.CurrentEpoch-BestEpochAccuracy) > self.EndCondEpochsWithoutImprovement and
                  (self.CurrentEpoch-BestEpochLoss) > self.EndCondEpochsWithoutImprovement ) ):
+                break
+            if (self.TrainingEndCondition == TTrainingEndConditionType.EndbyAccuracyThresholdandLoss and
+                ((self.CurrentEpoch-BestEpochAccuracy) > self.EndCondEpochsWithoutImprovement or
+                 ((loss*100)<self.EndCondMaxValue)) ):
                 break
 
 

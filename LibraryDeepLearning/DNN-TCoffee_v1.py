@@ -579,7 +579,7 @@ def test():
                 "-glt", "linear", "linear", "linear", "linear", "linear", \
                 "-gla", "relu", "relu", "relu", "relu", "relu", \
                 "--dropout", "0.005", "-b", "1000", \
-                "--training_end_cond", 'byAccuracyThreshold', '-e', "2000", '-tecv', '0.005', '-teci', '100', \
+                "--training_end_cond", 'byAccuracyThreshold_&_Loss', '-e', "2000", '-tecv', '0.005', '-teci', '100', \
                 "--optimizer", "adam", "-dn", "--learning_rate", "0.0001", \
                 "--n_alignment", \
                 "--n_stats", "--n_stats_file", "ParametersTesting_TrainingSet_ArchitectureSize.AligStats.csv", \

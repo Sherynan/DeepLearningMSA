@@ -4046,7 +4046,7 @@ class LibraryDeepLearning():
             self.StatisticsFile = Path(self.DStatisticsDirectory+args.StatisticsFile)
             #print(self.StatisticsFile.resolve())
             print('StatisticsFile3: ', self.StatisticsFile.absolute())
-            print('StatisticsFile3: ', self.StatisticsFile.revolve())
+            print('StatisticsFile3: ', self.StatisticsFile.resolve())
 
 
 

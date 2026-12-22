@@ -560,7 +560,7 @@ def test():
                 "--dropout", "0.005", "-b", "1000", \
                 "--training_end_cond", 'byAccuracyThreshold', '-e', "100", '-tecv', '0.10', '-teci', '10', \
                 "--optimizer", "adam", "-dn", "--learning_rate", "0.0001", \
-                "--n_alignment", "--n_align_dir", "./Output/Alignments/", \
+                "--n_alignment", "--n_align_dir", "./Output/Alignments/", "--n_align_steps", "100", \
                 "--n_stats", "--n_stats_file", "./Output/ParametersTesting_TrainingSet_ArchitectureSize.AligStats.csv", \
                 "--n_stats_name", "ParameterTesting_TrainingSet_ArchitectureSize", "--n_add_neural_stats", \
                 "--training_executions_number", "1", \
@@ -571,7 +571,7 @@ def test():
 #--------------------------->
     # --> Testing Architecture Size - Test_Params
     testargs = ["DNN-TCoffee_v1.py", '--experiment_name', 'ParameterTesting_TrainingSet_ArchitectureSize', \
-                "--input_dir", "../Test/Params_Test2/", "--output_dir", "./NewLibs/Params_Test/", \
+                "--input_dir", "../Test/Arch_Test/", "--output_dir", "./NewLibs/Arch_Test/", \
                 "-a", "generic", "-ai", "6", "-ao", "1", \
                 "-el", "--embedding_dims", "10", \
                 "-gls", "1000", "1500", "500", "100", "1", \
@@ -579,7 +579,7 @@ def test():
                 "-glt", "linear", "linear", "linear", "linear", "linear", \
                 "-gla", "relu", "relu", "relu", "relu", "relu", \
                 "--dropout", "0.005", "-b", "1000", \
-                "--training_end_cond", 'byAccuracyThreshold_&_Loss', '-e', "2000", '-tecv', '0.005', '-teci', '100', \
+                "--training_end_cond", 'byAccuracyThreshold_&_Loss', '-e', "2000", '-tecv', '0.5', '-teci', '100', \
                 "--optimizer", "adam", "-dn", "--learning_rate", "0.0001", \
                 "--n_alignment", \
                 "--n_stats", "--n_stats_file", "ParametersTesting_TrainingSet_ArchitectureSize.AligStats.csv", \
